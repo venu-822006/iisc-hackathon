@@ -1,0 +1,11 @@
+{
+  "Programming Languages": ["Python", "JavaScript", "TypeScript", "Java", "Go", "Rust", "C++"],
+  "Web Frameworks": ["FastAPI", "Django", "Flask", "React", "Next.js", "Vue.js", "Angular"],
+  "DevOps & Cloud": ["Docker", "Kubernetes", "CI/CD", "GitHub Actions", "Terraform", "AWS", "GCP", "Azure"],
+  "Databases": ["MongoDB", "PostgreSQL", "MySQL", "Redis", "Elasticsearch"],
+  "AI & ML": ["TensorFlow", "PyTorch", "scikit-learn", "Hugging Face", "LangChain", "RAG", "Embeddings"],
+  "Version Control": ["Git", "GitHub", "GitLab"],
+  "Operating Systems": ["Linux", "Bash Scripting"],
+  "APIs": ["REST APIs", "GraphQL", "gRPC"],
+  "Soft Skills": ["Communication", "Problem Solving", "Collaboration", "Leadership"]
+}

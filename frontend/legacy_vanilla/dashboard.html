@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AI Adaptive Onboarding</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-page">
+    <nav class="navbar">
+        <div class="logo">AI Onboarding Engine</div>
+        <button id="logout-btn" class="btn secondary-btn">Logout</button>
+    </nav>
+    
+    <main class="dashboard-container">
+        <section class="input-section card">
+            <h2>Generate Learning Roadmap</h2>
+            <form id="analyze-form">
+                <div class="input-group">
+                    <label for="resume">Upload Resume (.pdf, .docx, .txt)</label>
+                    <input type="file" id="resume" accept=".pdf,.docx,.txt" required>
+                </div>
+                <div class="input-group">
+                    <label for="job_description">Job Description</label>
+                    <textarea id="job_description" rows="5" required placeholder="Paste the target job description here..."></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn" id="analyze-btn">Analyze & Generate Roadmap</button>
+            </form>
+            <div id="loading" class="hidden">Analyzing... Please wait.</div>
+        </section>
+        
+        <section id="results-section" class="hidden">
+            <div class="results-grid">
+                <div class="card chart-container">
+                    <h3>Skill Radar</h3>
+                    <canvas id="skillRadarChart"></canvas>
+                </div>
+                
+                <div class="card">
+                    <h3>Missing Skills</h3>
+                    <ul id="missing-skills-list" class="skills-list"></ul>
+                </div>
+                
+                <div class="card full-width">
+                    <h3>Learning Roadmap Timeline</h3>
+                    <div class="timeline" id="learning-timeline"></div>
+                </div>
+                
+                <div class="card full-width">
+                    <h3>Recommended Courses</h3>
+                    <div class="courses-grid" id="courses-list"></div>
+                </div>
+                
+                <div class="card full-width llm-explanation">
+                    <h3>AI Explanation</h3>
+                    <p id="explanation-text"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+# Environments
+.env
+
+# Javascript dependencies
+node_modules/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+
+# Logs
+*.log
+
+# Dataset files (ignore raw datasets so they aren't uploaded)
+# Uncomment to ignore datasets if they are large
+# data/resume_dataset/*.csv
+# data/job_description_dataset/*.csv
+# data/onet_dataset/*.csv
+# data/courses_dataset/*.json

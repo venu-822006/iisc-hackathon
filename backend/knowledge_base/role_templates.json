@@ -1,0 +1,22 @@
+{
+  "Backend Engineer": {
+    "core_skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "Git"],
+    "nice_to_have": ["Kubernetes", "Redis", "GraphQL"],
+    "experience_level": "Mid-Level"
+  },
+  "Frontend Engineer": {
+    "core_skills": ["JavaScript", "TypeScript", "React", "CSS", "Git"],
+    "nice_to_have": ["Next.js", "GraphQL", "Jest"],
+    "experience_level": "Mid-Level"
+  },
+  "DevOps Engineer": {
+    "core_skills": ["Docker", "Kubernetes", "CI/CD", "Linux", "Terraform"],
+    "nice_to_have": ["AWS", "GCP", "Ansible"],
+    "experience_level": "Senior"
+  },
+  "ML Engineer": {
+    "core_skills": ["Python", "PyTorch", "scikit-learn", "Git", "Embeddings"],
+    "nice_to_have": ["LangChain", "RAG", "Hugging Face"],
+    "experience_level": "Mid-Level"
+  }
+}
